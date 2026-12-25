@@ -1,20 +1,24 @@
 ---
 title: My Bitcoin Takeover Top 10 (So Far)
 permalink: /top-10/
-description: Nico's running Top 10 Bitcoin Takeover podcast episodes, ranked by a latecomer working through the whole catalog.
-# Hidden until the blog has 20 posts. To launch: fill in the list, delete the next line.
-published: false
+seo_title: "My Bitcoin Takeover Top 10 Episodes (So Far) | Late to the Takeover"
+description: "Nico's running Top 10 Bitcoin Takeover podcast episodes after 20 reviews — ranked by lore value, chaos, and how much a latecomer actually learned."
 ---
-<!-- Placeholder. The nav link appears automatically once site.posts.size >= 20 (top10_threshold in _config.yml),
-     but this page is only built after "published: false" is removed. -->
+{% if site.posts.size >= site.top10_threshold %}
+Twenty posts into speedrunning the [Bitcoin Takeover](https://bitcoin-takeover.com/) back catalog, I finally have enough episodes under my belt to rank them. This is a living list — I'll update it as new reviews drop and old favorites get dethroned. Criteria: lore value, how much I actually learned, vibes/chaos, and rewatch value.
 
-1. *TBD*
-2. *TBD*
-3. *TBD*
-4. *TBD*
-5. *TBD*
-6. *TBD*
-7. *TBD*
-8. *TBD*
-9. *TBD*
-10. *TBD*
+1. **S17 E46 — TABConf 8 Livestream, Part 1** (★★★★½) — The origin story that hooked me from a Georgia State library desk: crooked webcam, Paul Sztorc's quantum demo, Christopher Allen, and TABConf's "funeral" happening behind Vlad. ([My review](/2026/10/tabconf-8-livestream-bitcoin-takeover-s17-e46/) · [Official episode](https://bitcoin-takeover.com/s17-e46-livestream-from-tabconf-8-part-1-feat-paul-sztorc-andre-beganski-alex-lewin-janusz-christopher-allen-will-michael-tidwell/))
+2. **S17 E19 — Amaury Séchet on Forking Bitcoin Twice** (★★★★½) — Four and a half hours of brutally self-aware block-size-war lore, launch-night "sticks and some glue," and a cat cameo. ([My review](/2026/12/amaury-sechet-forking-bitcoin-twice-block-size-wars-bitcoin-takeover-s17-e19/) · [Official episode](https://bitcoin-takeover.com/s17-e19-amaury-sechet-on-forking-bitcoin-twice-quantum-fud-scars-from-the-block-size-wars/))
+3. **S16 E12 — Martti Malmi on Bitcoin in 2009 & Satoshi** (★★★★½) — Pure primary-source 2009 history from the guy who ran Satoshi's WordPress and still tells people not to follow him on Twitter. ([My review](/2026/10/martti-malmi-bitcoin-2009-satoshi-bitcoin-takeover-s16-e12/) · [Official episode](https://bitcoin-takeover.com/s16-e12-martti-malmi-on-bitcoin-in-2009-satoshi-nakamoto/))
+4. **S17 E10 — Mark Karpelès on Mt. Gox** (★★★★½) — Wildly candid 2010–2014 lore, a 79,957 BTC hard-fork pitch, and Vlad's immutability check landing like a brick. ([My review](/2026/12/mark-karpeles-mt-gox-hard-fork-bitcoin-takeover-s17-e10/) · [Official episode](https://bitcoin-takeover.com/s17-e10-mark-karpeles-on-mt-gox-the-1feex-fortune-his-plan-to-hard-fork-bitcoin/))
+5. **S14 E4 — Peter Todd vs Sergej Kotliar on Full RBF** (★★★★½) — My first real live Bitcoin debate: fast, tense, zero fluff, and I finally understood what a mempool policy war looks like. ([My review](/2026/12/peter-todd-sergej-kotliar-full-rbf-debate-bitcoin-takeover-s14-e4/) · [Official episode](https://bitcoin-takeover.com/peter-todd-sergej-kotliar-full-rbf-debate-s14-e4/))
+6. **S12 E2 — Amir Taaki on the Early Days of Bitcoin** (★★★★½) — More lore per minute than almost anything I've heard — poker origins, the BIP process, and zero PR filter. ([My review](/2026/11/amir-taaki-early-days-of-bitcoin-bip-dark-wallet-bitcoin-takeover-s12-e2/) · [Official episode](https://bitcoin-takeover.com/s12-e2-amir-taaki-on-the-early-days-of-bitcoin/))
+7. **S17 E21 — Paul Sztorc Hard Forks Bitcoin to Launch eCash** (★★★★½) — A fork announced live on air, a free-coins debate, and an all-time "B Cash to E Cash" line. ([My review](/2026/12/paul-sztorc-ecash-hard-fork-drivechains-bitcoin-takeover-s17-e21/) · [Official episode](https://bitcoin-takeover.com/s17-e21-paul-sztorc-hard-forks-bitcoin-to-launch-ecash-with-drivechains/))
+8. **S17 E31 — Alex Waltz Reveals Bitcoin's First Miner** (★★★★½) — True-crime detective energy applied to Bitcoin's first 170 blocks, with actual on-chain receipts. ([My review](/2026/11/alex-waltz-bitcoins-first-miner-bitcoin-takeover-s17-e31/) · [Official episode](https://bitcoin-takeover.com/s17-e31-alex-waltz-reveals-bitcoins-first-miner/))
+9. **S14 E15 — Phil Zimmermann on Bitcoin, Cryptography & PGP** (★★★★½) — Cypherpunk legend energy, wholesome Hal Finney stories, and an honest critique of Bitcoin from someone who earned the right to make it. ([My review](/2026/11/phil-zimmermann-pgp-hal-finney-bitcoin-takeover-s14-e15/) · [Official episode](https://bitcoin-takeover.com/s14-e15-phil-zimmermann-on-bitcoin-cryptography-pgp/))
+10. **S1 E1 — Donald McIntyre (Remastered)** (★★★★½) — Going all the way back to episode one: Tim May, Nick Szabo, why money is three million years old, and lowkey moving in hindsight. ([My review](/2026/10/donald-mcintyre-s1-e1-remastered-bitcoin-takeover/) · [Official episode](https://bitcoin-takeover.com/remembering-donald-mcintyre-s1-e1-remaster-on-bitcoin-tim-may-nick-szabo-and-the-history-of-money/))
+
+*Last updated: Post #20 (S4 E10 — Rodolfo Novak on Coldcard). Unofficial fan blog. Not affiliated with Bitcoin Takeover. Not financial advice.*
+{% else %}
+This page unlocks with Post #20 — check back soon!
+{% endif %}
