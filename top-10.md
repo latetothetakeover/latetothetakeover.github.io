@@ -18,7 +18,7 @@ Twenty posts into speedrunning the [Bitcoin Takeover](https://bitcoin-takeover.c
 9. **S14 E15 — Phil Zimmermann on Bitcoin, Cryptography & PGP** (★★★★½) — Cypherpunk legend energy, wholesome Hal Finney stories, and an honest critique of Bitcoin from someone who earned the right to make it. ([My review](/2026/11/phil-zimmermann-pgp-hal-finney-bitcoin-takeover-s14-e15/) · [Official episode](https://bitcoin-takeover.com/s14-e15-phil-zimmermann-on-bitcoin-cryptography-pgp/))
 10. **S1 E1 — Donald McIntyre (Remastered)** (★★★★½) — Going all the way back to episode one: Tim May, Nick Szabo, why money is three million years old, and lowkey moving in hindsight. ([My review](/2026/10/donald-mcintyre-s1-e1-remastered-bitcoin-takeover/) · [Official episode](https://bitcoin-takeover.com/remembering-donald-mcintyre-s1-e1-remaster-on-bitcoin-tim-may-nick-szabo-and-the-history-of-money/))
 
-*Last updated: Post #20 (S4 E10 — Rodolfo Novak on Coldcard). Unofficial fan blog. Not affiliated with Bitcoin Takeover. Not financial advice.*
+*Last updated: Post #{{ site.posts.size }} ([{{ site.posts.first.episode }}: {{ site.posts.first.title }}]({{ site.posts.first.url }})). Unofficial fan blog. Not affiliated with Bitcoin Takeover. Not financial advice.*
 {% else %}
 This page unlocks with Post #20 — check back soon!
 {% endif %}
